@@ -10,20 +10,14 @@
     <h2>Welcome</h2>
     <p>Login to your account</p>
 
-    <form method="post" action="/Account/Login">
-        <div class="input-box">
-            <label>Username</label>
-            <input type="text" name="username"
-                   placeholder="Enter username" required />
-        </div>
+    <form action="/login" method="post">
+    <input type="text" name="username"
+           placeholder="Username" required>
 
-        <div class="input-box">
-            <label>Password</label>
-            <input type="password" name="password"
-                   placeholder="Enter password" required />
-        </div>
+    <input type="password" name="password"
+           placeholder="Password" required>
 
-        <button type="submit">LOGIN</button>
+    <button type="submit">Login</button>
     </form>
 
     <div class="footer">
